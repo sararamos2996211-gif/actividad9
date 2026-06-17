@@ -1,0 +1,16 @@
+PREGUNTAS Y RESPUESTA ACTIVIDAD 9
+
+PREGUNTA #1:¿Qué es un servidor en una aplicación web?
+RESPUESTA:"B. Un sistema que ejecuta aplicaciones y responde solicitudes de los usuarios "
+
+
+PREGUNTA #2:¿Qué significa que un servidor escuche en un puerto?
+RESPUESTA:"B. Que el servidor está esperando solicitudes en una dirección específica "
+
+
+PREGUNTA #3:¿Cuál de los siguientes elementos es importante para la estabilidad de un servidor?
+RESPUESTA:"B. Monitorear ejecución y registrar errores "
+
+
+PREGUNTA #4:¿Qué son los logs en un servidor?
+RESPUESTA:"A. Archivos que registran la actividad y eventos del sistema
